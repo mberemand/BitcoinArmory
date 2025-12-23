@@ -28,7 +28,7 @@ import qtpy
 from qtpy import QtCore, QtGui, QtWidgets
 
 from armorycolors import Colors, htmlColor, QAPP
-from armoryengine.ArmoryUtils import HMAC256, \
+from armoryengine.ArmoryUtils import HMAC256, touchFile, \
    OS_LINUX, OS_MACOSX, OS_WINDOWS, AllowAsync, USE_TESTNET, USE_REGTEST, \
    CLI_OPTIONS, getVersionString, BTCARMORY_VERSION, \
    LOGINFO, LOGWARN, LOGDEBUG, LOGEXCEPT, LOGERROR, INTERNET_STATUS, \

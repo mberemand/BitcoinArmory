@@ -27,7 +27,7 @@ from armorycolors import Colors, htmlColor
 from armoryengine.MultiSigUtils import calcLockboxID, createLockboxEntryStr,\
    LBPREFIX, isBareLockbox, isP2SHLockbox
 from armoryengine.ArmoryUtils import BTC_HOME_DIR, MAX_COMMENT_LENGTH, \
-   UNKNOWN
+   UNKNOWN, touchFile
 
 from ui.TreeViewGUI import AddressTreeModel
 from ui.QrCodeMatrix import CreateQRMatrix
